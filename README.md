@@ -1,10 +1,10 @@
 <h1 align="center">Hi 👋, I'm Abdul Matin</h1>
 <h3 align="center">An Aspiring AI/ML Engineer from India</h3>
 
-- 👨‍💻 All of my works are available at [https://github.com/matin7068](https://github.com/matin7068)
+## 👨‍💻 All of my works are available at [https://github.com/matin7068](https://github.com/matin7068)
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/abdul-matin-301314216/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/abdul-matin-301314216/" height="30" width="40" /></a>
 </p>
 
