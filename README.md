@@ -20,9 +20,8 @@ I'm passionate about building intelligent software using Machine Learning, Deep 
 
 ### Languages
 - Python
-- C++
-- C
-- SQL
+- C/C++
+- C#
 
 ### AI / Machine Learning
 - TensorFlow
@@ -31,15 +30,12 @@ I'm passionate about building intelligent software using Machine Learning, Deep 
 - OpenCV
 - Pandas
 - NumPy
-- Matplotlib
+
 
 ### Tools
-- Git
 - GitHub
-- Linux
 - VS Code
 - Jupyter Notebook
-- Google Colab
 - Anaconda
 
 ### Currently Exploring
@@ -47,7 +43,6 @@ I'm passionate about building intelligent software using Machine Learning, Deep 
 - Large Language Models (LLMs)
 - Deep Learning
 - Computer Vision
-- MLOps
 
 ---
 
@@ -64,14 +59,6 @@ End-to-end ML projects covering data preprocessing, feature engineering, model t
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=matin7068&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=matin7068&layout=compact&theme=github_dark)
-
----
-
 ## 🌐 Connect With Me
 
 - GitHub: https://github.com/matin7068
@@ -79,4 +66,3 @@ End-to-end ML projects covering data preprocessing, feature engineering, model t
 
 ---
 
-> *"Learning. Building. Improving."*
